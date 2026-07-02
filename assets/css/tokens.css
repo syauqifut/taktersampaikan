@@ -1,0 +1,27 @@
+:root {
+  /* §4.1 palet */
+  --color-paper: #eae3d3;
+  --color-paper-card: #f3eee3;
+  --color-ink: #3b2e22;
+  --color-ink-muted: #6b5a47;
+  --color-ink-faint: #8a7762;
+  --color-ink-context: #574839;
+  --color-wax: #8c2f2f;
+  --color-wax-hover: #6b2222;
+  --color-airmail-red: #a32d2d;
+  --color-airmail-blue: #185fa5;
+  --color-skeleton: #ddd5c8;
+
+  /* §4.2 tipografi */
+  --font-ui: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-typewriter: 'Special Elite', cursive;
+
+  /* §4.2a layout */
+  --feed-max-width: min(720px, calc(100vw - 2 * var(--feed-padding-x)));
+  --feed-padding-x: 16px;
+  --card-padding: 18px;
+  --card-gap: 16px;
+  --airmail-stripe-width: 9px;
+  --airmail-frame-padding: 7px;
+}
